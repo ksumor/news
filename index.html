@@ -22,7 +22,7 @@ h1{font: bold 26px/1.2 Georgia,serif;margin:0 0 5px}.intro{color:var(--muted);ma
 .feature{background:#fff;border:1px solid var(--line);border-radius:9px;overflow:hidden;margin-bottom:16px}
 .feature .photo{height:220px;margin:0;border:0;border-radius:0;background:linear-gradient(135deg,#dce5ec,#eef2f5)}
 .photo{height:165px;border:1px dashed #b6c4cf;border-radius:7px;background:linear-gradient(135deg,#e8eef3,#d9e3ea);display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;color:#607588;font-size:12px}
-.photo small{display:block;color:#81909b;margin-top:5px}
+.photo small{display:block;color:#81909b;margin-top:5px}.photo img{width:100%;height:100%;object-fit:cover;display:block;border-radius:inherit}.photo:has(img){padding:0;border-style:solid;overflow:hidden}
 .featurebody{padding:18px 20px}.meta{font-size:10px;color:#89939c;text-transform:uppercase;letter-spacing:.7px;margin-bottom:7px}.tag{color:var(--blue);font-weight:700}
 h2{font: bold 23px/1.25 Georgia,serif;margin:0 0 9px}h3{font: bold 18px/1.3 Georgia,serif;margin:0 0 7px}
 .feature p,.article p{margin:8px 0;color:#46515b}.read{border:0;background:var(--pale);color:var(--blue);font-weight:700;padding:8px 11px;border-radius:5px;margin-top:8px}
@@ -52,7 +52,7 @@ footer{text-align:center;color:#98a1aa;font-size:10px;padding:25px}
  <div class="breaking"><b>КОРОТКО</b><span>В Северограде завершили подготовку городских площадок к зимним праздничным мероприятиям.</span></div>
  <h1>Главные новости</h1><p class="intro">Последние события, городская жизнь и материалы редакции</p>
  <section class="feature">
-  <div class="photo" id="slot-auction">МЕСТО ДЛЯ ФОТОГРАФИИ АУКЦИОНА<small>Файл: images/auction-hall.jpg</small></div>
+  <div class="photo" id="slot-auction"><img src="images/auction-hall.jpg" alt="Зал проведения аукциона"></div>
   <div class="featurebody"><div class="meta">18 декабря 2026 · <span class="tag">Экономика</span> · 20:10</div>
    <h2>В Северограде прошёл аукцион по продаже коммерческого имущества</h2>
    <p>В городе состоялись открытые торги по продаже складского комплекса и оборудования бывшего распределительного центра. В мероприятии приняли участие представители нескольких местных компаний и частные предприниматели.</p>
@@ -60,11 +60,11 @@ footer{text-align:center;color:#98a1aa;font-size:10px;padding:25px}
   </div>
  </section>
  <div class="newslist" id="newslist">
-  <article class="article" data-category="Город"><div class="photo">МЕСТО ДЛЯ ФОТО<small>images/winter-street.jpg</small></div><div><div class="meta">17 декабря 2026 · Город</div><h3>На нескольких улицах Северограда изменится схема движения</h3><p>В выходные дорожные службы проведут плановые работы. Водителей просят заранее учитывать временные ограничения.</p><button class="read" onclick="openArticle('roads')">Читать материал →</button></div></article>
-  <article class="article" data-category="События"><div class="photo">МЕСТО ДЛЯ ФОТО<small>images/city-library.jpg</small></div><div><div class="meta">12 декабря 2026 · События</div><h3>Городская библиотека открыла зимний цикл встреч с читателями</h3><p>В программе — лекции о местной истории, встречи с авторами и семейные мастер-классы.</p><button class="read" onclick="openArticle('library')">Читать материал →</button></div></article>
-  <article class="article" data-category="Город"><div class="photo">МЕСТО ДЛЯ ФОТО<small>images/transport.jpg</small></div><div><div class="meta">9 декабря 2026 · Город</div><h3>Автобусный маршрут № 6 вернулся к обычному расписанию</h3><p>После завершения ремонта остановочного павильона движение общественного транспорта восстановлено без изменений.</p><button class="read" onclick="openArticle('bus')">Читать материал →</button></div></article>
-  <article class="article" data-category="Общество"><div class="photo">МЕСТО ДЛЯ ФОТО<small>images/volkov-interview.jpg</small></div><div><div class="meta">5 декабря 2026 · Общество</div><h3>«После работы дома меня ждёт самый строгий начальник»: интервью с Андреем Волковым</h3><p>В рубрике о людях города старший следователь рассказал о своей работе, привычках и домашнем любимце — таксе по кличке Ричи.</p><button class="read" onclick="openArticle('interview')">Читать материал →</button></div></article>
-  <article class="article" data-category="Город"><div class="photo">МЕСТО ДЛЯ ФОТО<small>images/road-2019.jpg</small></div><div><div class="meta">7 ноября 2019 · Происшествия · Архив</div><h3>Полиция устанавливает обстоятельства наезда на пешехода</h3><p>Вечером 6 ноября на одной из улиц города пешеход получил тяжёлые травмы. Очевидцы сообщили, что автомобиль после происшествия скрылся.</p><button class="read" onclick="openArticle('accident')">Читать материал →</button></div></article>
+  <article class="article" data-category="Город"><div class="photo"><img src="images/winter-street.jpg" alt="Зимняя улица Северограда"></div><div><div class="meta">17 декабря 2026 · Город</div><h3>На нескольких улицах Северограда изменится схема движения</h3><p>В выходные дорожные службы проведут плановые работы. Водителей просят заранее учитывать временные ограничения.</p><button class="read" onclick="openArticle('roads')">Читать материал →</button></div></article>
+  <article class="article" data-category="События"><div class="photo"><img src="images/city-library.jpg" alt="Городская библиотека"></div><div><div class="meta">12 декабря 2026 · События</div><h3>Городская библиотека открыла зимний цикл встреч с читателями</h3><p>В программе — лекции о местной истории, встречи с авторами и семейные мастер-классы.</p><button class="read" onclick="openArticle('library')">Читать материал →</button></div></article>
+  <article class="article" data-category="Город"><div class="photo"><img src="images/transport.jpg" alt="Городской автобус"></div><div><div class="meta">9 декабря 2026 · Город</div><h3>Автобусный маршрут № 6 вернулся к обычному расписанию</h3><p>После завершения ремонта остановочного павильона движение общественного транспорта восстановлено без изменений.</p><button class="read" onclick="openArticle('bus')">Читать материал →</button></div></article>
+  <article class="article" data-category="Общество"><div class="photo"><img src="images/volkov-interview.jpg" alt="Андрей Волков"></div><div><div class="meta">5 декабря 2026 · Общество</div><h3>«После работы дома меня ждёт самый строгий начальник»: интервью с Андреем Волковым</h3><p>В рубрике о людях города старший следователь рассказал о своей работе, привычках и домашнем любимце — таксе по кличке Ричи.</p><button class="read" onclick="openArticle('interview')">Читать материал →</button></div></article>
+  <article class="article" data-category="Город"><div class="photo"><img src="images/road-2019.jpg" alt="Место дорожного происшествия"></div><div><div class="meta">7 ноября 2019 · Происшествия · Архив</div><h3>Полиция устанавливает обстоятельства наезда на пешехода</h3><p>Вечером 6 ноября на одной из улиц города пешеход получил тяжёлые травмы. Очевидцы сообщили, что автомобиль после происшествия скрылся.</p><button class="read" onclick="openArticle('accident')">Читать материал →</button></div></article>
  </div>
 </main>
 <aside class="sidecol">
@@ -102,7 +102,7 @@ bus:{date:'9 декабря 2026 · 07:50',category:'Город',title:'Авто
 'Сотрудники полиции просят возможных свидетелей происшествия обратиться в дежурную часть. Обстоятельства случившегося устанавливаются.'
 ]}
 };
-function photoBlock(file,alt){return `<div class="photo">МЕСТО ДЛЯ ФОТОГРАФИИ<small>Положите файл в папку images и назовите его: images/${file}</small></div>`}
+function photoBlock(file,alt){return `<div class="photo"><img src="images/${file}" alt="${alt}"></div>`}
 function openArticle(id){const a=articles[id];document.getElementById('main').innerHTML=`<div class="articlepage"><button class="back" onclick="showHome()">← Все новости</button><div class="meta">${a.date} · <span class="tag">${a.category}</span></div><h1>${a.title}</h1>${photoBlock(a.photo,a.alt)}<div class="body">${a.body.map(p=>`<p>${p}</p>`).join('')}<div class="note">Материал подготовлен редакцией портала «Североград сегодня».</div></div></div>`;window.scrollTo(0,0)}
 function showHome(){location.reload()}
 function filterNews(category){showHome();setTimeout(()=>{document.querySelectorAll('.article').forEach(el=>{el.style.display=el.dataset.category===category?'grid':'none'})},20)}
